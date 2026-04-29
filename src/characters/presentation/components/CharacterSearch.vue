@@ -24,7 +24,7 @@
 
 <script setup>
 // imports
-import { useStoreCharacters } from '@/stores/storeCharacters';
+import { useStoreCharacters } from '@/application/storeCharacters';
 
 // store
 const storeCharacters = useStoreCharacters();
